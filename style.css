@@ -1,0 +1,118 @@
+/* Style général de la page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #06b6d4, #0f172a); /* Dégradé animé */
+    background-size: 400% 400%;
+    animation: gradientBg 12s ease infinite;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Animation fluide pour le fond */
+@keyframes gradientBg {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Conteneur du formulaire avec effet de flou (Glassmorphism) */
+.form-container {
+    background-color: rgba(15, 23, 42, 0.85); 
+    backdrop-filter: blur(8px); /* Effet de flou en arrière-plan */
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5), 0 0 15px rgba(6, 182, 212, 0.1);
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid rgba(6, 182, 212, 0.2);
+    transform: translateY(0);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Légère élévation de la carte au survol */
+.form-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 45px rgba(0, 0, 0, 0.6), 0 0 25px rgba(6, 182, 212, 0.2);
+}
+
+h2 {
+    color: #06b6d4;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 26px;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Groupe de champs */
+.form-group {
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    color: #94a3b8; /* Couleur gris texturé plus doux */
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Activation de la couleur du label quand le champ est sélectionné */
+.form-group:focus-within label {
+    color: #06b6d4;
+}
+
+/* Champs de saisie de texte et sélection */
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #334155;
+    border-radius: 8px;
+    background-color: #1e293b;
+    color: #ffffff;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Effet moderne au clic sur un champ */
+input:focus, select:focus {
+    outline: none;
+    border-color: #06b6d4;
+    background-color: #0f172a;
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.2);
+}
+
+/* Bouton d'envoi dynamique */
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg, #06b6d4, #22d3ee); /* Bouton en dégradé */
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(6, 182, 212, 0.3);
+    transition: all 0.3s ease;
+}
+
+/* Effet de brillance et survol du bouton */
+button:hover {
+    background: linear-gradient(90deg, #22d3ee, #06b6d4);
+    box-shadow: 0 6px 20px rgba(6, 182, 212, 0.5);
+}
+
+button:active {
+    transform: scale(0.97);
+}
