@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'Inscription</title>
+    <style>
+        /* Style général de la page */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #06b6d4); /* Dégradé Bleu de nuit (#0f172a) vers Cyan (#06b6d4) */
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Conteneur du formulaire */
+        .form-container {
+            background-color: rgba(15, 23, 42, 0.9); /* Fond bleu de nuit transparent pour laisser passer le fond */
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 400px;
+            border: 1px solid rgba(6, 182, 212, 0.3); /* Bordure fine cyan subtile */
+        }
+
+        h2 {
+            color: #06b6d4; /* Texte Cyan */
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 25px;
+            font-size: 24px;
+        }
+
+        /* Groupe de champs */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            color: #e2e8f0; /* Texte clair */
+            margin-bottom: 8px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* Champs de saisie de texte et sélection */
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #334155;
+            border-radius: 6px;
+            background-color: #1e293b;
+            color: #ffffff;
+            font-size: 15px;
+            box-sizing: border-box;
+            transition: border-color 0.3s ease;
+        }
+
+        /* Effet au clic sur un champ */
+        input:focus, select:focus {
+            outline: none;
+            border-color: #06b6d4; /* Changement de bordure en Cyan */
+        }
+
+        /* Bouton d'envoi */
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #06b6d4; /* Bouton Cyan */
+            color: #0f172a; /* Texte Bleu de nuit pour le contraste */
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+        }
+
+        /* Effet au survol du bouton */
+        button:hover {
+            background-color: #22d3ee; /* Éclaircissement du cyan */
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Inscription</h2>
+        <form>
+            <div class="form-group">
+                <label for="lastname">Nom</label>
+                <input type="text" id="lastname" name="lastname" placeholder="Votre nom" required>
+            </div>
+
+            <div class="form-group">
+                <label for="firstname">Prénom</label>
+                <input type="text" id="firstname" name="firstname" placeholder="Votre prénom" required>
+            </div>
+
+            <div class="form-group">
+                <label for="age">Âge</label>
+                <input type="number" id="age" name="age" min="0" max="120" placeholder="Votre âge" required>
+            </div>
+
+            <div class="form-group">
+                <label for="gender">Sexe</label>
+                <select id="gender" name="gender" required>
+                    <option value="" disabled selected>Sélectionnez votre sexe</option>
+                    <option value="H">Homme</option>
+                    <option value="F">Femme</option>
+                    <option value="Autre">Autre</option>
+                </select>
+            </div>
+
+            <button type="submit">Valider</button>
+        </form>
+    </div>
+
+</body>
+</html>
